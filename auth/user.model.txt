@@ -1,8 +1,8 @@
-user model code
+User model with password encryption
 
 {
     name:String
     email:string
     password:Hashed
-    validation method:sha256 
+    validation method:sha256
 }
