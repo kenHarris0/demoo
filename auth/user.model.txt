@@ -1,1 +1,8 @@
-user model code
+user model code with email validation
+
+{
+    name:String
+    email:string
+    password:hashed email
+    validation method:email 
+}
