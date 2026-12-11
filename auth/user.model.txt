@@ -4,5 +4,5 @@ user model code with email validation
     name:String
     email:string
     password:hashed email
-    validation method:email 
+    validation method:sha256 
 }
